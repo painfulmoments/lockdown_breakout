@@ -2,6 +2,13 @@
 
 **从实验研究原型发展而来的 VR 恐怖逃脱游戏。**
 
+## 观看演示视频
+
+| ▶ [Lockdown：Breakout 实机演示](https://14mountain.com/engineering-lockdown#english-demo) | ▶ [SURF 2024 PC 演示](https://14mountain.com/research-vr-horror#pc-demo) |
+| --- | --- |
+| VR 实机画面，配有英文旁白和字幕 | 展示三个研究场景的 PC 录屏 |
+| [下载 MP4](https://github.com/painfulmoments/lockdown_breakout/releases/download/lockdown-english-video-2026-11-20/lockdown-breakout-english-demo.mp4) | [下载 MP4](https://github.com/painfulmoments/lockdown_breakout/releases/download/surf2024-pc-demo-2026-11-18/surf2024_pc_demo_1080p.mp4) |
+
 **Unity · Windows PC VR / OpenXR · 3 人游戏团队 · 2025**
 
 [PC VR 试玩下载](https://github.com/painfulmoments/lockdown_breakout/releases/tag/v0.1.0-pcvr) · [PC VR 中文试玩说明](PLAYING.zh-CN.md) · [旧版 SURF 试玩](SURF_PC_DEMO.zh-CN.md) · [English](README.md) · [项目案例](https://14mountain.com/engineering-lockdown) · [研究论文](https://doi.org/10.1016/j.cag.2025.104470)

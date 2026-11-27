@@ -2,6 +2,13 @@
 
 **A VR horror escape game developed from an experimental research prototype.**
 
+## Watch the demos
+
+| ▶ [Lockdown: Breakout gameplay](https://14mountain.com/engineering-lockdown#english-demo) | ▶ [SURF 2024 PC demo](https://14mountain.com/research-vr-horror#pc-demo) |
+| --- | --- |
+| VR gameplay with English narration and subtitles | PC recording of the three research scenes |
+| [Download MP4](https://github.com/painfulmoments/lockdown_breakout/releases/download/lockdown-english-video-2026-11-20/lockdown-breakout-english-demo.mp4) | [Download MP4](https://github.com/painfulmoments/lockdown_breakout/releases/download/surf2024-pc-demo-2026-11-18/surf2024_pc_demo_1080p.mp4) |
+
 **Unity · Windows PC VR / OpenXR · 3-person game team · 2025**
 
 [Download PC VR demo](https://github.com/painfulmoments/lockdown_breakout/releases/tag/v0.1.0-pcvr) · [PC VR play guide](PLAYING.md) · [Legacy SURF demo](SURF_PC_DEMO.md) · [中文主页](README.zh-CN.md) · [中文试玩说明](PLAYING.zh-CN.md) · [Project case study](https://14mountain.com/engineering-lockdown) · [Research paper](https://doi.org/10.1016/j.cag.2025.104470)
